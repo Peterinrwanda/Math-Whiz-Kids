@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Whiz Kids</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'display': ['"Fredoka One"', 'cursive'],
+              'body': ['"Nunito"', 'sans-serif'],
+            },
+            animation: {
+              'boing': 'boing 0.5s ease-out',
+              'tada': 'tada 1s ease-in-out',
+              'shake': 'shake 0.5s ease-in-out',
+            },
+            keyframes: {
+              boing: {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.1)' },
+              },
+              tada: {
+                '0%': { transform: 'scale(1)' },
+                '10%, 20%': { transform: 'scale(0.9) rotate(-3deg)' },
+                '30%, 50%, 70%, 90%': { transform: 'scale(1.1) rotate(3deg)' },
+                '40%, 60%, 80%': { transform: 'scale(1.1) rotate(-3deg)' },
+                '100%': { transform: 'scale(1) rotate(0)' },
+              },
+              shake: {
+                '0%, 100%': { transform: 'translateX(0)' },
+                '25%': { transform: 'translateX(-5px)' },
+                '75%': { transform: 'translateX(5px)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-blue-50 font-body">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
